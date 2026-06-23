@@ -1,0 +1,287 @@
+2026-03-13 09:42:52,860 - INFO - ===== START CRAWLER =====
+2026-03-13 09:42:52,861 - INFO - Fetching trending videos...
+2026-03-13 09:42:53,791 - INFO - Crawled 100 videos
+2026-03-13 09:42:53,791 - INFO - Saved file \u2192 data/raw/trending_2026_03_13.csv
+2026-03-13 09:42:53,793 - INFO - ===== CRAWLER FINISHED =====
+2026-03-13 09:44:51,886 - INFO - ===== START CRAWLER =====
+2026-03-13 09:44:51,887 - INFO - Today already crawled. Skipping...
+2026-03-13 09:49:23,940 - INFO - ===== START CRAWLER =====
+2026-03-13 09:49:23,940 - INFO - Fetching trending videos...
+2026-03-13 09:49:25,065 - INFO - Crawled 100 videos
+2026-03-13 09:49:25,067 - INFO - Saved file \u2192 data/raw/trending_2026_03_13.csv
+2026-03-13 09:49:25,067 - INFO - ===== CRAWLER FINISHED =====
+2026-03-13 10:00:35,012 - INFO - ===== START CRAWLER =====
+2026-03-13 10:00:35,012 - INFO - Fetching trending videos...
+2026-03-13 10:00:35,840 - INFO - Crawled 100 videos
+2026-03-13 10:00:35,855 - INFO - Saved file \u2192 data/raw/trending_2026_03_13.csv
+2026-03-13 10:00:35,855 - INFO - ===== CRAWLER FINISHED =====
+2026-03-13 11:34:53,746 - INFO - ===== START CRAWLER =====
+2026-03-13 11:34:53,748 - INFO - Today already crawled. Skipping...
+2026-03-13 11:37:27,971 - INFO - ===== START CRAWLER =====
+2026-03-13 11:37:27,971 - INFO - Fetching trending videos...
+2026-03-13 11:37:28,879 - INFO - Crawled 100 videos
+2026-03-13 11:37:28,879 - INFO - Saved file \u2192 data/raw/trending_2026_03_13.csv
+2026-03-13 11:37:28,879 - INFO - ===== CRAWLER FINISHED =====
+2026-03-14 06:35:50,348 - INFO - ===== START CRAWLER =====
+2026-03-14 06:35:50,349 - INFO - Fetching trending videos...
+2026-03-14 06:35:51,520 - INFO - Crawled 100 videos
+2026-03-14 06:35:51,527 - INFO - Saved file \u2192 data/raw/trending_2026_03_14.csv
+2026-03-14 06:35:51,529 - INFO - ===== CRAWLER FINISHED =====
+2026-03-15 14:01:27,014 - INFO - ===== START CRAWLER =====
+2026-03-15 14:01:27,030 - INFO - Fetching trending videos...
+2026-03-15 14:01:28,686 - INFO - Crawled 100 videos
+2026-03-15 14:01:28,686 - INFO - Saved file \u2192 data/raw/trending_2026_03_15.csv
+2026-03-15 14:01:28,686 - INFO - ===== CRAWLER FINISHED =====
+2026-03-16 06:46:35,596 - INFO - ===== START CRAWLER =====
+2026-03-16 06:46:35,597 - INFO - Fetching trending videos...
+2026-03-16 06:46:37,016 - INFO - Crawled 100 videos
+2026-03-16 06:46:37,017 - INFO - Saved file \u2192 data/raw/trending_2026_03_16.csv
+2026-03-16 06:46:37,017 - INFO - ===== CRAWLER FINISHED =====
+2026-03-17 08:09:05,003 - INFO - ===== START CRAWLER =====
+2026-03-17 08:09:05,005 - INFO - Fetching trending videos...
+2026-03-17 08:09:07,608 - INFO - Crawled 100 videos
+2026-03-17 08:09:07,725 - INFO - Saved file \u2192 data/raw/trending_2026_03_17.csv
+2026-03-17 08:09:07,732 - INFO - ===== CRAWLER FINISHED =====
+2026-03-18 07:55:29,694 - INFO - ===== START CRAWLER =====
+2026-03-18 07:55:29,695 - INFO - Fetching trending videos...
+2026-03-18 07:55:31,597 - INFO - Crawled 100 videos
+2026-03-18 07:55:31,597 - INFO - Saved file \u2192 data/raw/trending_2026_03_18.csv
+2026-03-18 07:55:31,598 - INFO - ===== CRAWLER FINISHED =====
+2026-03-19 09:29:22,663 - INFO - ===== START CRAWLER =====
+2026-03-19 09:29:22,665 - INFO - Fetching trending videos...
+2026-03-19 09:29:23,765 - INFO - Crawled 100 videos
+2026-03-19 09:29:23,766 - INFO - Saved file \u2192 data/raw/trending_2026_03_19.csv
+2026-03-19 09:29:23,766 - INFO - ===== CRAWLER FINISHED =====
+2026-03-20 14:37:16,799 - INFO - ===== START CRAWLER =====
+2026-03-20 14:37:16,804 - INFO - Fetching trending videos...
+2026-03-20 14:37:19,340 - INFO - Crawled 100 videos
+2026-03-20 14:37:19,795 - INFO - Saved file \u2192 data/raw/trending_2026_03_20.csv
+2026-03-20 14:37:19,852 - INFO - ===== CRAWLER FINISHED =====
+2026-03-21 08:31:50,206 - INFO - ===== START CRAWLER =====
+2026-03-21 08:31:50,208 - INFO - Fetching trending videos...
+2026-03-21 08:31:51,909 - INFO - Crawled 100 videos
+2026-03-21 08:31:51,909 - INFO - Saved file \u2192 data/raw/trending_2026_03_21.csv
+2026-03-21 08:31:51,910 - INFO - ===== CRAWLER FINISHED =====
+2026-03-22 11:45:35,938 - INFO - ===== START CRAWLER =====
+2026-03-22 11:45:35,967 - INFO - Fetching trending videos...
+2026-03-22 11:45:37,164 - INFO - Crawled 100 videos
+2026-03-22 11:45:37,165 - INFO - Saved file \u2192 data/raw/trending_2026_03_22.csv
+2026-03-22 11:45:37,166 - INFO - ===== CRAWLER FINISHED =====
+2026-03-23 11:48:01,656 - INFO - ===== START CRAWLER =====
+2026-03-23 11:48:01,664 - INFO - Fetching trending videos...
+2026-03-23 11:49:29,279 - INFO - Crawled 100 videos
+2026-03-23 11:49:29,279 - INFO - Saved file \u2192 data/raw/trending_2026_03_23.csv
+2026-03-23 11:49:29,279 - INFO - ===== CRAWLER FINISHED =====
+2026-03-23 22:00:02,392 - INFO - ===== START CRAWLER =====
+2026-03-23 22:00:02,420 - INFO - Today already crawled. Skipping...
+2026-03-24 17:15:38,480 - INFO - ===== START CRAWLER =====
+2026-03-24 17:15:38,481 - INFO - Fetching trending videos...
+2026-03-24 17:15:40,109 - INFO - Crawled 100 videos
+2026-03-24 17:15:40,111 - INFO - Saved file \u2192 data/raw/trending_2026_03_24.csv
+2026-03-24 17:15:40,111 - INFO - ===== CRAWLER FINISHED =====
+2026-03-25 08:57:19,955 - INFO - ===== START CRAWLER =====
+2026-03-25 08:57:19,980 - INFO - Fetching trending videos...
+2026-03-25 08:57:20,695 - INFO - Crawled 100 videos
+2026-03-25 08:57:20,695 - INFO - Saved file \u2192 data/raw/trending_2026_03_25.csv
+2026-03-25 08:57:20,711 - INFO - ===== CRAWLER FINISHED =====
+2026-03-26 08:08:32,830 - INFO - ===== START CRAWLER =====
+2026-03-26 08:08:32,845 - INFO - Fetching trending videos...
+2026-03-26 08:08:33,611 - INFO - Crawled 100 videos
+2026-03-26 08:08:33,612 - INFO - Saved file \u2192 data/raw/trending_2026_03_26.csv
+2026-03-26 08:08:33,612 - INFO - ===== CRAWLER FINISHED =====
+2026-03-27 09:01:34,392 - INFO - ===== START CRAWLER =====
+2026-03-27 09:01:34,392 - INFO - Fetching trending videos...
+2026-03-27 09:01:35,699 - INFO - Crawled 100 videos
+2026-03-27 09:01:35,699 - INFO - Saved file \u2192 data/raw/trending_2026_03_27.csv
+2026-03-27 09:01:35,715 - INFO - ===== CRAWLER FINISHED =====
+2026-03-28 08:31:00,417 - INFO - ===== START CRAWLER =====
+2026-03-28 08:31:00,417 - INFO - Fetching trending videos...
+2026-03-28 08:31:01,493 - INFO - Crawled 100 videos
+2026-03-28 08:31:01,493 - INFO - Saved file \u2192 data/raw/trending_2026_03_28.csv
+2026-03-28 08:31:01,493 - INFO - ===== CRAWLER FINISHED =====
+2026-03-28 22:00:02,796 - INFO - ===== START CRAWLER =====
+2026-03-28 22:00:02,823 - INFO - Today already crawled. Skipping...
+2026-03-29 20:57:24,443 - INFO - ===== START CRAWLER =====
+2026-03-29 20:57:24,444 - INFO - Fetching trending videos...
+2026-03-29 20:57:25,375 - INFO - Crawled 100 videos
+2026-03-29 20:57:25,376 - INFO - Saved file \u2192 data/raw/trending_2026_03_29.csv
+2026-03-29 20:57:25,376 - INFO - ===== CRAWLER FINISHED =====
+2026-03-30 08:03:13,512 - INFO - ===== START CRAWLER =====
+2026-03-30 08:03:13,517 - INFO - Fetching trending videos...
+2026-03-30 08:03:15,303 - INFO - Crawled 100 videos
+2026-03-30 08:03:15,305 - INFO - Saved file \u2192 data/raw/trending_2026_03_30.csv
+2026-03-30 08:03:15,306 - INFO - ===== CRAWLER FINISHED =====
+2026-03-30 09:53:19,515 - INFO - ===== START CRAWLER =====
+2026-03-30 09:53:19,516 - INFO - Fetching trending videos...
+2026-03-30 09:53:20,559 - INFO - Crawled 100 videos
+2026-03-30 09:53:20,560 - INFO - Saved file \u2192 data/raw/trending_2026_03_30.csv
+2026-03-30 09:53:20,560 - INFO - ===== CRAWLER FINISHED =====
+2026-03-31 14:30:52,121 - INFO - ===== START CRAWLER =====
+2026-03-31 14:30:52,124 - INFO - Fetching trending videos...
+2026-03-31 14:30:53,732 - INFO - Crawled 100 videos
+2026-03-31 14:30:53,732 - INFO - Saved file \u2192 data/raw/trending_2026_03_31.csv
+2026-03-31 14:30:53,732 - INFO - ===== CRAWLER FINISHED =====
+2026-04-01 09:27:39,354 - INFO - ===== START CRAWLER =====
+2026-04-01 09:27:39,374 - INFO - Fetching trending videos...
+2026-04-01 09:27:40,521 - INFO - Crawled 100 videos
+2026-04-01 09:27:40,522 - INFO - Saved file \u2192 data/raw/trending_2026_04_01.csv
+2026-04-01 09:27:40,523 - INFO - ===== CRAWLER FINISHED =====
+2026-04-02 19:36:30,114 - INFO - ===== START CRAWLER =====
+2026-04-02 19:36:30,116 - INFO - Fetching trending videos...
+2026-04-02 19:36:31,451 - INFO - Crawled 100 videos
+2026-04-02 19:36:31,454 - INFO - Saved file \u2192 data/raw/trending_2026_04_02.csv
+2026-04-02 19:36:31,456 - INFO - ===== CRAWLER FINISHED =====
+2026-04-02 22:00:03,040 - INFO - ===== START CRAWLER =====
+2026-04-02 22:00:03,046 - INFO - Today already crawled. Skipping...
+2026-04-03 21:25:13,892 - INFO - ===== START CRAWLER =====
+2026-04-03 21:25:13,895 - INFO - Fetching trending videos...
+2026-04-03 21:25:14,969 - INFO - Crawled 100 videos
+2026-04-03 21:25:14,970 - INFO - Saved file \u2192 data/raw/trending_2026_04_03.csv
+2026-04-03 21:25:14,987 - INFO - ===== CRAWLER FINISHED =====
+                                                                                                                                                                                                                                                                                                                                   2026-04-05 07:14:40,058 - INFO - ===== START CRAWLER =====
+2026-04-05 07:14:40,058 - INFO - Fetching trending videos...
+2026-04-05 07:14:40,855 - INFO - Crawled 100 videos
+2026-04-05 07:14:40,855 - INFO - Saved file \u2192 data/raw/trending_2026_04_05.csv
+2026-04-05 07:14:40,855 - INFO - ===== CRAWLER FINISHED =====
+2026-04-05 07:36:17,160 - INFO - ===== START CRAWLER =====
+2026-04-05 07:36:17,160 - INFO - Today already crawled. Skipping...
+2026-04-06 19:56:42,669 - INFO - ===== START CRAWLER =====
+2026-04-06 19:56:42,879 - INFO - Fetching trending videos...
+2026-04-06 19:56:44,692 - INFO - Crawled 100 videos
+2026-04-06 19:56:44,707 - INFO - Saved file \u2192 data/raw/trending_2026_04_06.csv
+2026-04-06 19:56:44,957 - INFO - ===== CRAWLER FINISHED =====
+2026-04-07 09:28:51,588 - INFO - ===== START CRAWLER =====
+2026-04-07 09:28:51,591 - INFO - Fetching trending videos...
+2026-04-07 09:28:52,734 - INFO - Crawled 100 videos
+2026-04-07 09:28:52,736 - INFO - Saved file \u2192 data/raw/trending_2026_04_07.csv
+2026-04-07 09:28:52,737 - INFO - ===== CRAWLER FINISHED =====
+2026-04-08 09:23:58,444 - INFO - ===== START CRAWLER =====
+2026-04-08 09:23:58,447 - INFO - Fetching trending videos...
+2026-04-08 09:23:59,973 - INFO - Crawled 100 videos
+2026-04-08 09:23:59,975 - INFO - Saved file \u2192 data/raw/trending_2026_04_08.csv
+2026-04-08 09:23:59,975 - INFO - ===== CRAWLER FINISHED =====
+2026-04-09 13:51:15,782 - INFO - ===== START CRAWLER =====
+2026-04-09 13:51:15,784 - INFO - Fetching trending videos...
+2026-04-09 13:51:16,994 - INFO - Crawled 100 videos
+2026-04-09 13:51:16,995 - INFO - Saved file \u2192 data/raw/trending_2026_04_09.csv
+2026-04-09 13:51:16,995 - INFO - ===== CRAWLER FINISHED =====
+2026-04-10 09:27:04,510 - INFO - ===== START CRAWLER =====
+2026-04-10 09:27:04,531 - INFO - Fetching trending videos...
+2026-04-10 09:27:06,275 - INFO - Crawled 100 videos
+2026-04-10 09:27:06,277 - INFO - Saved file \u2192 data/raw/trending_2026_04_10.csv
+2026-04-10 09:27:06,278 - INFO - ===== CRAWLER FINISHED =====
+2026-04-11 18:57:09,092 - INFO - ===== START CRAWLER =====
+2026-04-11 18:57:09,096 - INFO - Fetching trending videos...
+2026-04-11 18:57:12,385 - INFO - Crawled 100 videos
+2026-04-11 18:57:12,398 - INFO - Saved file \u2192 data/raw/trending_2026_04_11.csv
+2026-04-11 18:57:12,400 - INFO - ===== CRAWLER FINISHED =====
+2026-04-12 14:11:59,861 - INFO - ===== START CRAWLER =====
+2026-04-12 14:11:59,938 - INFO - Fetching trending videos...
+2026-04-12 14:12:07,010 - INFO - Crawled 100 videos
+2026-04-12 14:12:07,139 - INFO - Saved file \u2192 data/raw/trending_2026_04_12.csv
+2026-04-12 14:12:07,140 - INFO - ===== CRAWLER FINISHED =====
+2026-04-13 12:04:18,548 - INFO - ===== START CRAWLER =====
+2026-04-13 12:04:18,549 - INFO - Fetching trending videos...
+2026-04-13 12:04:19,597 - INFO - Crawled 100 videos
+2026-04-13 12:04:19,601 - INFO - Saved file \u2192 data/raw/trending_2026_04_13.csv
+2026-04-13 12:04:19,606 - INFO - ===== CRAWLER FINISHED =====
+2026-04-13 22:01:28,246 - INFO - ===== START CRAWLER =====
+2026-04-13 22:01:28,249 - INFO - Today already crawled. Skipping...
+2026-04-14 22:00:02,252 - INFO - ===== START CRAWLER =====
+2026-04-14 22:00:02,252 - INFO - Fetching trending videos...
+2026-04-14 22:00:03,384 - INFO - Crawled 100 videos
+2026-04-14 22:00:03,384 - INFO - Saved file \u2192 data/raw/trending_2026_04_14.csv
+2026-04-14 22:00:03,384 - INFO - ===== CRAWLER FINISHED =====
+2026-04-15 22:00:02,551 - INFO - ===== START CRAWLER =====
+2026-04-15 22:00:02,551 - INFO - Fetching trending videos...
+2026-04-15 22:00:05,782 - INFO - Crawled 100 videos
+2026-04-15 22:00:05,782 - INFO - Saved file \u2192 data/raw/trending_2026_04_15.csv
+2026-04-15 22:00:05,782 - INFO - ===== CRAWLER FINISHED =====
+2026-04-16 22:50:25,624 - INFO - ===== START CRAWLER =====
+2026-04-16 22:50:25,626 - INFO - Fetching trending videos...
+2026-04-16 22:50:28,114 - INFO - Crawled 100 videos
+2026-04-16 22:50:28,115 - INFO - Saved file \u2192 data/raw/trending_2026_04_16.csv
+2026-04-16 22:50:28,115 - INFO - ===== CRAWLER FINISHED =====
+2026-04-17 22:00:02,506 - INFO - ===== START CRAWLER =====
+2026-04-17 22:00:02,521 - INFO - Fetching trending videos...
+2026-04-17 22:00:04,276 - INFO - Crawled 100 videos
+2026-04-17 22:00:04,276 - INFO - Saved file \u2192 data/raw/trending_2026_04_17.csv
+2026-04-17 22:00:04,276 - INFO - ===== CRAWLER FINISHED =====
+2026-04-18 22:00:02,139 - INFO - ===== START CRAWLER =====
+2026-04-18 22:00:02,159 - INFO - Fetching trending videos...
+2026-04-18 22:00:03,155 - INFO - Crawled 100 videos
+2026-04-18 22:00:03,155 - INFO - Saved file \u2192 data/raw/trending_2026_04_18.csv
+2026-04-18 22:00:03,155 - INFO - ===== CRAWLER FINISHED =====
+2026-04-19 19:50:17,477 - INFO - ===== START CRAWLER =====
+2026-04-19 19:50:17,478 - INFO - Fetching trending videos...
+2026-04-19 19:50:18,785 - INFO - Crawled 100 videos
+2026-04-19 19:50:18,785 - INFO - Saved file \u2192 data/raw/trending_2026_04_19.csv
+2026-04-19 19:50:18,786 - INFO - ===== CRAWLER FINISHED =====
+2026-04-20 18:01:19,020 - INFO - ===== START CRAWLER =====
+2026-04-20 18:01:19,134 - INFO - Fetching trending videos...
+2026-04-20 18:01:21,936 - INFO - Crawled 100 videos
+2026-04-20 18:01:21,938 - INFO - Saved file \u2192 data/raw/trending_2026_04_20.csv
+2026-04-20 18:01:21,938 - INFO - ===== CRAWLER FINISHED =====
+2026-04-21 09:31:29,713 - INFO - ===== START CRAWLER =====
+2026-04-21 09:31:29,721 - INFO - Fetching trending videos...
+2026-04-21 09:31:33,646 - INFO - Crawled 100 videos
+2026-04-21 09:31:33,653 - INFO - Saved file \u2192 data/raw/trending_2026_04_21.csv
+2026-04-21 09:31:33,653 - INFO - ===== CRAWLER FINISHED =====
+2026-04-21 22:00:29,377 - INFO - ===== START CRAWLER =====
+2026-04-21 22:00:29,385 - INFO - Today already crawled. Skipping...
+2026-04-22 21:17:11,056 - INFO - ===== START CRAWLER =====
+2026-04-22 21:17:11,073 - INFO - Fetching trending videos...
+2026-04-22 21:17:12,307 - INFO - Crawled 100 videos
+2026-04-22 21:17:12,308 - INFO - Saved file \u2192 data/raw/trending_2026_04_22.csv
+2026-04-22 21:17:12,310 - INFO - ===== CRAWLER FINISHED =====
+2026-04-23 14:13:44,090 - INFO - ===== START CRAWLER =====
+2026-04-23 14:13:44,094 - INFO - Fetching trending videos...
+2026-04-23 14:13:45,888 - INFO - Crawled 100 videos
+2026-04-23 14:13:45,890 - INFO - Saved file \u2192 data/raw/trending_2026_04_23.csv
+2026-04-23 14:13:45,890 - INFO - ===== CRAWLER FINISHED =====
+2026-04-23 22:01:52,609 - INFO - ===== START CRAWLER =====
+2026-04-23 22:01:52,919 - INFO - Today already crawled. Skipping...
+2026-04-24 20:34:46,805 - INFO - ===== START CRAWLER =====
+2026-04-24 20:34:46,807 - INFO - Fetching trending videos...
+2026-04-24 20:34:50,040 - INFO - Crawled 100 videos
+2026-04-24 20:34:50,040 - INFO - Saved file \u2192 data/raw/trending_2026_04_24.csv
+2026-04-24 20:34:50,041 - INFO - ===== CRAWLER FINISHED =====
+2026-04-25 15:12:41,853 - INFO - ===== START CRAWLER =====
+2026-04-25 15:12:41,854 - INFO - Fetching trending videos...
+2026-04-25 15:12:45,779 - INFO - Crawled 100 videos
+2026-04-25 15:12:45,896 - INFO - Saved file \u2192 data/raw/trending_2026_04_25.csv
+2026-04-25 15:12:45,897 - INFO - ===== CRAWLER FINISHED =====
+2026-04-26 19:25:19,894 - INFO - ===== START CRAWLER =====
+2026-04-26 19:25:19,894 - INFO - Fetching trending videos...
+2026-04-26 19:25:21,180 - INFO - Crawled 100 videos
+2026-04-26 19:25:21,180 - INFO - Saved file \u2192 data/raw/trending_2026_04_26.csv
+2026-04-26 19:25:21,180 - INFO - ===== CRAWLER FINISHED =====
+2026-04-27 22:08:54,088 - INFO - ===== START CRAWLER =====
+2026-04-27 22:08:54,091 - INFO - Fetching trending videos...
+2026-04-27 22:08:56,042 - INFO - Crawled 100 videos
+2026-04-27 22:08:56,051 - INFO - Saved file \u2192 data/raw/trending_2026_04_27.csv
+2026-04-27 22:08:56,056 - INFO - ===== CRAWLER FINISHED =====
+2026-04-28 23:13:15,730 - INFO - ===== START CRAWLER =====
+2026-04-28 23:13:15,736 - INFO - Fetching trending videos...
+2026-04-28 23:13:17,657 - INFO - Crawled 100 videos
+2026-04-28 23:13:17,661 - INFO - Saved file \u2192 data/raw/trending_2026_04_28.csv
+2026-04-28 23:13:17,662 - INFO - ===== CRAWLER FINISHED =====
+2026-04-28 23:13:40,593 - INFO - ===== START CRAWLER =====
+2026-04-28 23:13:40,596 - INFO - Today already crawled. Skipping...
+2026-04-29 22:00:02,803 - INFO - ===== START CRAWLER =====
+2026-04-29 22:00:02,828 - INFO - Fetching trending videos...
+2026-04-29 22:00:04,571 - INFO - Crawled 100 videos
+2026-04-29 22:00:04,572 - INFO - Saved file \u2192 data/raw/trending_2026_04_29.csv
+2026-04-29 22:00:04,573 - INFO - ===== CRAWLER FINISHED =====
+2026-04-30 20:48:09,313 - INFO - ===== START CRAWLER =====
+2026-04-30 20:48:09,314 - INFO - Fetching trending videos...
+2026-04-30 20:48:10,889 - INFO - Crawled 100 videos
+2026-04-30 20:48:10,890 - INFO - Saved file \u2192 data/raw/trending_2026_04_30.csv
+2026-04-30 20:48:10,890 - INFO - ===== CRAWLER FINISHED =====
+2026-04-30 22:00:02,476 - INFO - ===== START CRAWLER =====
+2026-04-30 22:00:02,479 - INFO - Today already crawled. Skipping...
+2026-05-02 10:44:02,845 - INFO - ===== START CRAWLER =====
+2026-05-02 10:44:02,858 - INFO - Fetching trending videos...
+2026-05-02 10:44:06,121 - INFO - Crawled 100 videos
+2026-05-02 10:44:06,573 - INFO - Saved file \u2192 data/raw/trending_2026_05_02.csv
+2026-05-02 10:44:06,725 - INFO - ===== CRAWLER FINISHED =====

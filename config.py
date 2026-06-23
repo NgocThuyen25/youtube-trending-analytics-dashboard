@@ -1,0 +1,9 @@
+API_KEY = "AIzaSyBzixlaB5qd7gYAg5AGk0yPpNE15nrYvgY"
+
+REGION_CODE = "VN"
+
+MAX_RESULTS_PER_PAGE = 50
+TOTAL_VIDEOS = 100
+
+RAW_DATA_FOLDER = "data/raw"
+LOG_FILE = "logs/crawler.log"
