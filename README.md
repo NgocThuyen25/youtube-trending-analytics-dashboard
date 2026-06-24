@@ -2,15 +2,15 @@
 
 ## Project Overview
 
-This project analyzes YouTube Trending Video data using an end-to-end analytics workflow, including data extraction, transformation, storage in a MySQL data warehouse, and interactive visualization in Power BI.
+This project analyzes YouTube Trending Video data in Vietnam using an end-to-end analytics workflow, from data collection and ETL processing to data warehousing, SQL analytics, and interactive Power BI dashboards.
 
-The goal is to identify trending patterns, category performance, channel engagement, and video popularity through data-driven insights.
+The objective is to uncover trending patterns, category performance, publishing-time impact, engagement behavior, and key factors influencing video popularity through data-driven insights.
 
 ---
 
 ## Project Architecture
 
-Raw CSV Data
+YouTube Trending Data Collection
 
 ↓
 
@@ -22,7 +22,7 @@ MySQL Data Warehouse
 
 ↓
 
-Star Schema Modeling
+SQL Analytics
 
 ↓
 
@@ -38,7 +38,7 @@ Power BI Dashboard
 * Pandas
 * NumPy
 
-### Database
+### Database & Analytics
 
 * MySQL
 * SQL
@@ -57,7 +57,7 @@ Power BI Dashboard
 
 * Git
 * GitHub
-* Pycharm
+* PyCharm
 * MySQL Workbench
 
 ---
@@ -70,28 +70,30 @@ Power BI Dashboard
 
 Stores daily trending video metrics:
 
-* Views
-* Likes
-* Comments
-* Trending Date
-* Engagement Metrics
+* Trending Rank
+* View Count
+* Like Count
+* Comment Count
+* Engagement
+* Engagement Rate
+* Views Per Hour
+* Video Age Hours
+* Publish Hour
 
 ### Dimension Tables
 
 **dim_video**
 
 * Video ID
-* Title
-* Publish Date
-
-**dim_channel**
-
+* Video Title
 * Channel Information
+* Publish Date
+* Duration
 
 **dim_category**
 
-* Video Categories
-
+* Category ID
+* Category Name
 
 ---
 
@@ -99,20 +101,37 @@ Stores daily trending video metrics:
 
 ### Extract
 
-* Load raw YouTube trending datasets
+* Crawl YouTube Trending Video data
+* Collect video metadata and performance metrics
 
 ### Transform
 
 * Data cleaning
 * Missing value handling
-* Data type conversion
-* Feature preparation
+* Datetime conversion
+* Duplicate removal
+* Feature engineering
+* Validation checks
 
 ### Load
 
-* Load transformed data into MySQL
-* Populate dimension tables
-* Populate fact table
+* Load dimension tables
+* Load fact table
+* Populate MySQL Data Warehouse
+
+---
+
+## SQL Analytics
+
+Performed analytical SQL queries including:
+
+* JOIN operations
+* Aggregations and GROUP BY
+* Ranking functions
+* Window functions
+* Category analysis
+* Trending analysis
+* KPI calculations
 
 ---
 
@@ -124,64 +143,85 @@ Stores daily trending video metrics:
 * Total Likes
 * Total Comments
 * Total Videos
+* Trending Activity
 
 ### Category Analysis
 
 * Top Categories
 * Category Performance Comparison
+* Average Views by Category
 
-### Channel Analysis
+### Time Analysis
 
-* Top Performing Channels
-* Channel Engagement Metrics
-
-### Trending Analysis
-
+* Publishing Hour Analysis
+* Weekend vs Weekday Analysis
 * Trending Activity Over Time
-* Daily and Monthly Performance Trends
+
+### Engagement Analysis
+
+* Engagement Distribution
+* Views vs Engagement Analysis
+* Engagement Performance Comparison
+
+### Top Videos Analysis
+
+* Top Trending Videos
+* Top Performing Channels
+* Ranking Analysis
+
+### Executive Summary
+
+* Key Findings
+* Business Insights
+* Recommendations
+
+---
+
+## Key Insights
+
+* Views Per Hour remains a critical indicator of early trending performance.
+* Film & Animation and Music categories generated the highest average views.
+* Publishing videos around 4 PM significantly maximizes initial visibility and performance.
+* A high engagement rate alone does not guarantee trending success, as view volume plays a larger role.
+* Trending videos often achieve rapid view growth shortly after publishing, particularly during the late afternoon.
 
 ---
 
 ## Key Skills Demonstrated
 
+* Data Collection & Crawling
 * Data Cleaning
 * ETL Development
-* SQL Querying
+* Feature Engineering
+* SQL Analytics
 * Data Warehouse Modeling
 * Star Schema Design
 * Power BI Dashboard Development
 * DAX Measures
 * Business Intelligence Reporting
+* Data Storytelling
 
 ---
 
 ## Project Structure
 
-youtube-trending-analytics
+```text
+youtube-trending-analytics/
 
-├── crawler/          # YouTube data collection
-
-├── analysis/         # Exploratory Data Analysis (EDA)
-
-├── data/             # Raw and processed datasets
-
-├── etl/              # Data cleaning and warehouse loading
-
-├── sql/              # Schema and analytical SQL queries
-
-├── powerbi/          # Power BI dashboard file
-
-├── screenshots/      # Dashboard screenshots
-
-├── logs/             # ETL execution logs
-
-├── utils/            # Helper functions
-
+├── crawler/
+├── analysis/
+├── data/
+├── etl/
+├── sql/
+├── powerbi/
+├── screenshots/
+├── logs/
+├── utils/
+│
 ├── config.py
-
 ├── requirements.txt
-
 └── README.md
+```
 
 ---
 
@@ -189,27 +229,34 @@ youtube-trending-analytics
 
 ### Overview Dashboard
 
-(Add screenshot here)
+![Overview Dashboard](screenshots/Overview.png)
 
 ### Category Analysis
 
-(Add screenshot here)
+![Category Analysis](screenshots/Categories.png)
 
-### Data Model (Star Schema)
+### Time Analysis
 
-(Add screenshot here)
+![Time Analysis](screenshots/Time%20Analysis.png)
 
----
+### Engagement Analysis
 
-## Future Improvements
+![Engagement Analysis](screenshots/Engagement.png)
 
-* Automated ETL scheduling
-* Incremental data loading
-* Advanced engagement analysis
-* Trend prediction using machine learning
+### Top Videos Analysis
 
----
+![Top Videos Analysis](screenshots/Top%20Videos.png)
 
-## Author
+### Executive Summary & Insights
 
-Data Analyst Portfolio Project
+![Insights Dashboard](screenshots/Insights.png)
+
+
+## Data Model (Star Schema)
+
+![Star Schema](screenshots/star_schema.png)
+
+
+
+```
+```
